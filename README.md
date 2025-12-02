@@ -1,10 +1,7 @@
 # genepro
 
 <figure>
-<img src="juniper_art.png" alt="art of a juniper, 'ginepro' in Italian" width=300px/>
-<figcaption>
-<i>Art of a juniper, "ginepro" in Italian, made with the</i> <a href="https://github.com/anopara/genetic-drawing">genetic drawing repo</a> <i>by</i> <a href="https://github.com/anopara">@anopara</a>.
-</figcaption>
+<img src="trees_art.png" alt="art of a trees" width=300px/>
 </figure>
 
 

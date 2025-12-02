@@ -2,9 +2,9 @@ import inspect
 from copy import deepcopy
 import numpy as np
 
-from genepro.node import Node
-from genepro import node_impl
-from genepro.node_impl import Feature, Constant
+from mt_genepro.node import Node
+from mt_genepro import node_impl
+from mt_genepro.node_impl import Feature, Constant
 
 
 def compute_linear_scaling(y,p):

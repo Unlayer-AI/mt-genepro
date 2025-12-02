@@ -1,5 +1,5 @@
 import numpy as np
-from genepro.node import Node
+from mt_genepro.node import Node
 
 
 class Plus(Node):
